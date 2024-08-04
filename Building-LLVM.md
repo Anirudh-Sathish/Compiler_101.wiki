@@ -14,4 +14,8 @@ Now you are ready to start
 5. cmake -G "Ninja" -DCMAKE_INSTALL_PREFIX=../install -DCMAKE_BUILD_TYPE="Debug" -DLLVM_TARGETS_TO_BUILD="host" ../llvm -DLLVM_ENABLE_PROJECTS="clang;mlir;llvm" -DCMAKE_CXX_FLAGS=" -ggdb3 -gdwarf-4 " -DLLVM_INCLUDE_EXAMPLES=ON 
 6. The above command also builds examples
 7. ninja install ( Use -j 1, when you dont have many cores, or else you might have errors in linking process)
+8. For faster builds, you can use shared build features: -DBUILD_SHARED_LIBS=On
 
+The command for the same:
+`cmake -G "Ninja" -DCMAKE_INSTALL_PREFIX=../install -DCMAKE_BUILD_TYPE="Debug" -DLLVM_TARGETS_TO_BUILD="host" ../llvm -DLLVM_ENABLE_PROJECTS="clang;mlir;llvm" -DCMAKE_CXX_FLAGS=" -ggdb3 -gdwarf-4 " -DBUILD_SHARED_LIBS=On
+`
