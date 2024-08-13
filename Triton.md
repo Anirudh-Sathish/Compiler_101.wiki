@@ -1,4 +1,4 @@
-#### Things to reemeber
+#### Things to remember
 1. Download and follow the procedure from triton repository
 2. Use a virtual env
 3. Try to have a python version higher than 3.8
